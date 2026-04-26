@@ -791,11 +791,26 @@ class _PurchaseSheetState extends State<_PurchaseSheet> {
         await NotificationService.scheduleEventReminder(ticket: ticket);
 
         if (mounted) {
+          ScaffoldMessenger.of(context).showSnackBar(
+            const SnackBar(
+              content: Text('Ticket Confirmed! SMS Confirmation Sent.'),
+              backgroundColor: AppColors.success,
+            ),
+          );
           Navigator.pop(context);
           Navigator.push(
             context,
             MaterialPageRoute(
               builder: (_) => TicketScreen(ticket: ticket),
+            ),
+          );
+        }
+      } else {
+        if (mounted) {
+          ScaffoldMessenger.of(context).showSnackBar(
+            const SnackBar(
+              content: Text('Could not create ticket. Please try again.'),
+              backgroundColor: AppColors.error,
             ),
           );
         }

@@ -239,7 +239,7 @@ class _DiscoverScreenState extends State<DiscoverScreen> {
           Icon(Icons.event_busy_rounded, size: 72, color: AppColors.divider),
           const SizedBox(height: 16),
           const Text(
-            'No events found',
+            'No events available',
             style: TextStyle(
               fontSize: 20,
               fontWeight: FontWeight.w800,

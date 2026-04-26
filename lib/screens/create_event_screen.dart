@@ -549,7 +549,7 @@ class _CreateEventScreenState extends State<CreateEventScreen> {
           padding: EdgeInsets.only(
             bottom: MediaQuery.of(ctx).viewInsets.bottom,
           ),
-          child: Padding(
+          child: SingleChildScrollView(
             padding: const EdgeInsets.all(24),
             child: Column(
               mainAxisSize: MainAxisSize.min,
@@ -599,7 +599,7 @@ class _CreateEventScreenState extends State<CreateEventScreen> {
                   decoration: const InputDecoration(
                       labelText: 'Description (optional)'),
                 ),
-                const SizedBox(height: 20),
+                const SizedBox(height: 24),
                 SizedBox(
                   width: double.infinity,
                   child: ElevatedButton(

@@ -126,6 +126,7 @@ class EventService {
       await ref.putFile(imageFile);
       return await ref.getDownloadURL();
     } catch (e) {
+      debugPrint('Firebase Storage Error: $e');
       return null;
     }
   }
