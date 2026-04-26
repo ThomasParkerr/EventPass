@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "942147572556",
+    "project_id": "event-pass-545c7",
+    "storage_bucket": "event-pass-545c7.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:942147572556:android:c8393f3eeb164c4b90f5e9",
+        "android_client_info": {
+          "package_name": "com.example.event_pass_events"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDERdN3u4p_U6_QDY0fbBBpJjo1XGVyMic"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:942147572556:android:83f8938aac259e6590f5e9",
+        "android_client_info": {
+          "package_name": "com.example.newapp"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDERdN3u4p_U6_QDY0fbBBpJjo1XGVyMic"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
